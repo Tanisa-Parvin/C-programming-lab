@@ -1,0 +1,32 @@
+// Write a C program to perform Insertion sort :-
+
+#include<stdio.h>
+int main()
+{
+	int n,i,j,key;
+	printf("Enter the array size:");
+	scanf("%d",&n);
+	int a[n];
+	printf("Enter the elements:\n");
+	for(i=0;i<n;i++)
+	{
+		scanf("%d",&a[i]);
+	}
+	for(i=1;i<n;i++)
+	{
+		key=a[i];
+		j=i-1;
+		while(j>=0 && a[j]>key)
+		{
+			a[j+1]=a[j];
+			j--;
+		}
+		a[j+1]=key;
+	}
+	printf("Array in assending order:\n");
+	for(i=0;i<n;i++)
+	{
+		printf("%d\t",a[i]);
+	}
+	return 0;
+}
